@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Process Summary | The Worlds of Aya Takano</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:ital@0;1&family=Jost:wght@300;400&display=swap"
+    rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Jost", sans-serif;
+      font-weight: 300;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #2b2a2e;
+      background: #f6f1e8;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 5rem 1.5rem;
+    }
+
+    .logo {
+      display: block;
+      text-align: center;
+      font-family: "Pinyon Script", cursive;
+      font-size: 2rem;
+    }
+
+    h1,
+    h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 400;
+      text-transform: lowercase;
+    }
+
+    h1 {
+      margin-top: 0.5rem;
+      text-align: center;
+      font-size: 4rem;
+      font-style: italic;
+      line-height: 1.1;
+    }
+
+    .byline {
+      margin-top: 1rem;
+      text-align: center;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #6d6a78;
+    }
+
+    section {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid #2b2a2e;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    p+p {
+      margin-top: 1.1rem;
+    }
+
+    .quote {
+      margin: 1.5rem 0;
+      padding-left: 1rem;
+      border-left: 2px solid #a33c5e;
+      font-family: "Playfair Display", Georgia, serif;
+      font-style: italic;
+      font-size: 1.3rem;
+      line-height: 1.5;
+    }
+
+    .shots {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin: 2rem 0;
+    }
+
+    .shots img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: top;
+      border: 6px solid white;
+    }
+
+    figcaption {
+      margin-top: 0.3rem;
+      font-family: "Playfair Display", Georgia, serif;
+      font-style: italic;
+      font-size: 0.95rem;
+      color: #6d6a78;
+    }
+
+    ul {
+      margin: 1rem 0 0 1.2rem;
+    }
+
+    li+li {
+      margin-top: 0.4rem;
+    }
+
+
+    .strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.75rem;
+      align-items: start;
+      margin: 2.5rem -6rem 0;
+    }
+
+    .strip img,
+    .stage img {
+      display: block;
+      width: 100%;
+      border: 4px solid white;
+    }
+
+    .strip figcaption span {
+      display: block;
+      font-family: "Jost", sans-serif;
+      font-style: normal;
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #a33c5e;
+    }
+
+    .stage {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .stage img {
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .date {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #a33c5e;
+    }
+
+    .label {
+      display: block;
+      margin-top: 1rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #6d6a78;
+    }
+
+    .stage ul,
+    .qa {
+      margin-top: 0.3rem;
+    }
+
+    .qa {
+      list-style: none;
+      margin-left: 0;
+    }
+
+    .qa li {
+      padding: 0.8rem 0;
+      border-bottom: 1px solid #d8cfc4;
+    }
+
+    .qa li+li {
+      margin-top: 0;
+    }
+
+    .qa b {
+      display: block;
+      font-family: "Playfair Display", Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.15rem;
+    }
+
+    code {
+      font-family: Menlo, Consolas, monospace;
+      font-size: 0.85em;
+      background: rgba(255, 255, 255, 0.7);
+      padding: 0.05rem 0.3rem;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #2b2a2e;
+      font-size: 0.85rem;
+      color: #6d6a78;
+    }
+
+    @media (max-width: 1000px) {
+      .strip {
+        margin: 2.5rem 0 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 3rem 1.25rem;
+      }
+
+      h1 {
+        font-size: 2.8rem;
+      }
+
+      h2 {
+        font-size: 1.9rem;
+      }
+
+      .shots,
+      .stage {
+        grid-template-columns: 1fr;
+      }
+
+      .strip {
+        grid-template-columns: repeat(3, 1fr);
+        margin: 2rem 0 0;
+      }
+
+      .stage img {
+        max-width: 220px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <h1>process summary</h1>
+    <p class="byline">Grace Wang, designer and developer &middot; Chelsea Lee, creative director &middot; Nov to Dec
+      2026</p>
+
+    <figure class="strip-wrap">
+      <div class="strip">
+        <figure><img src="images/v1.jpg" alt="Mockup A home page">
+          <figcaption><span>Nov 4</span>Mockup A</figcaption>
+        </figure>
+        <figure><img src="images/v2.jpg" alt="Mockup B home page">
+          <figcaption><span>Nov 4</span>Mockup B</figcaption>
+        </figure>
+        <figure><img src="images/v3.jpg" alt="Initial build home page">
+          <figcaption><span>Nov 10</span>Initial build</figcaption>
+        </figure>
+        <figure><img src="images/v4.jpg" alt="Fully realized home page">
+          <figcaption><span>Nov 17</span>Fully realized</figcaption>
+        </figure>
+        <figure><img src="images/v5.jpg" alt="Final home page">
+          <figcaption><span>Dec 2</span>Final</figcaption>
+        </figure>
+      </div>
+    </figure>
+
+    <section>
+      <h2>where i started</h2>
+      <p>I knew a little about Aya Takano before this project. I had seen her paintings and knew she came out of
+        Superflat with Takashi Murakami, but I didn't know anything about her life.</p>
+      <p>Chelsea's content outline gave me the structure: a home page, early life, Superflat, her art, exhibitions, and
+        sources. I filled in the details from Wikipedia and her artist page on Kaikai Kiki. The more I read, the more
+        her paintings made sense. She grew up reading her father's science fiction books, and she has said that until
+        she was nineteen, she believed everything she read was true. That explains a lot about the floating girls and
+        planets in her work.</p>
+    </section>
+
+    <section>
+      <div>
+        <span class="date">Nov 4</span>
+        <h2>mockup a</h2>
+        <p>Chelsea's first notes asked for something dreamy and pastel, with a script title, thin sans serif text, and
+          overlapping, asymmetrical layouts. My first try had floating doodles, falling petals, and drifting clouds, and
+          it was way too busy, so I cut most of it.</p>
+        <span class="label">What it looked like</span>
+        <ul>
+          <li>Soft watercolor blobs of pink and blue behind the page</li>
+          <li>A hollow, outlined title</li>
+          <li>Text on the left and the painting on the right, cut into a blob shape</li>
+          <li>Facts spread in a loose grid with red labels</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div>
+        <span class="date">Nov 4</span>
+        <h2>mockup b</h2>
+        <p>I made a second, simpler version to compare against: one centered column where the painting is the hero and
+          everything stacks underneath it.</p>
+        <span class="label">What changed from A</span>
+        <ul>
+          <li>One centered column instead of a split layout</li>
+          <li>A full-width painting with soft rounded corners</li>
+          <li>A smooth pink-to-blue gradient instead of blobs</li>
+          <li>Facts as a plain list with thin pink lines</li>
+        </ul>
+        <span class="label">Chelsea's call</span>
+        <p>She picked B. She wanted a carousel of paintings under the hero, headers that weren't just outlines, tighter
+          letter spacing, nav buttons that change shape on hover, and a footer that felt like her paintings.</p>
+      </div>
+    </section>
+
+    <section>
+      <div>
+        <span class="date">Nov 10</span>
+        <h2>initial build</h2>
+        <p>I built all six pages on Mockup B and worked through Chelsea's notes one at a time. I also tried two other
+          directions, a bolder one with gradient banners and pastel cards, and one that gave each page its own colors.
+          Both looked generic, so I went back to B.</p>
+        <span class="label">What changed from B</span>
+        <ul>
+          <li>A carousel of five paintings that slides on its own</li>
+          <li>Nav links that turn into different pastel shapes on hover</li>
+          <li>White outlined titles, since Chelsea thought outlines would look delicate in white</li>
+          <li>Section headers filled with a red-to-purple gradient</li>
+          <li>A blue polka dot footer, after a triangle pattern didn't work</li>
+        </ul>
+        <span class="label">Chelsea's notes</span>
+        <p>The white title was hard to read on the pink. She wanted a real nav bar and footer, a pink-and-purple
+          gradient instead of red, and more whimsy. Everything was too centered.</p>
+      </div>
+    </section>
+
+    <section>
+      <div>
+        <span class="date">Nov 15 to 17</span>
+        <h2>fully realized</h2>
+        <p>This was the biggest change. I fixed Chelsea's notes first, but the site still looked like every other quick
+          website, so I pushed it toward a printed magazine.</p>
+        <span class="label">What changed from the initial build</span>
+        <ul>
+          <li>A see-through white nav bar with the logo on the left and links on the right</li>
+          <li>A footer made from the triangle pattern in one of her paintings, under a white layer</li>
+          <li>A filled pink-to-purple title instead of a white outline, for contrast</li>
+          <li>Columns. Splitting every row in half just looked like the old page cut down the middle, so I made them
+            uneven and let the paintings switch sides.</li>
+          <li>A paper background, thin black lines between sections, and paintings framed in white like photo prints
+          </li>
+          <li>Solid ink section headers instead of gradients</li>
+          <li>More content from Wikipedia, rewritten in plain sentences</li>
+        </ul>
+        <span class="label">What I tried and dropped</span>
+        <p>A big drop cap at the start of the first paragraph. It looked awkward on such a short paragraph.</p>
+      </div>
+    </section>
+
+    <section>
+      <div>
+        <span class="date">Dec 2</span>
+        <h2>final</h2>
+        <p class="quote">"Overall great job! I love the layout."</p>
+        <span class="label">What changed</span>
+        <ul>
+          <li>A stronger gradient that runs pink to cream to blue down the whole page</li>
+          <li>All titles and headers in lowercase</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>how i built it</h2>
+      <p>The site is six HTML pages that share one stylesheet, so a change in one place updates every page. I used CSS
+        grid for the columns, flexbox for the nav bar and footer, and one media query that stacks everything into one
+        column on phones. The carousel and hover shapes are CSS, with no JavaScript. I worked in VS Code and used Google
+        Fonts for Pinyon Script, Playfair Display, and Jost.</p>
+    </section>
+
+    <section>
+      <h2>learning with AI</h2>
+      <p>I used Claude, an AI assistant made by Anthropic, as a coding partner and tutor. When I saw something I wanted
+        to understand or change, I asked how it worked, and then I decided what to keep. These are some of the questions
+        that taught me the most:</p>
+      <ul class="qa">
+        <li><b>"How did you make the watercolor background?"</b>Layered <code>radial-gradient</code> circles that fade
+          to transparent. Moving the percentages moves the blobs.</li>
+        <li><b>"How do the fonts work?"</b>A Google Fonts link in the head, then <code>font-family</code> in the CSS.
+          The hollow letters use <code>-webkit-text-stroke</code> with a transparent fill.</li>
+        <li><b>"How did you make the oval not perfect?"</b>Four different <code>border-radius</code> values, one for
+          each corner.</li>
+        <li><b>"What does <code>@media</code> do?"</b>It holds rules that only apply on small screens, and it goes at
+          the bottom of the file so it wins.</li>
+        <li><b>"What does Chelsea mean by more white typography?"</b>It helped me read her note. White outlines only
+          work on a colored background, and the rest of the page needed filled text.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>what i learned</h2>
+      <p>The hardest part was that Chelsea's notes sometimes pulled in different directions. She liked thin outlined
+        titles but also wanted better contrast. Mockup B was one column, but later she wanted columns. Each time, I
+        tried to figure out what problem the note was really solving and kept that part.</p>
+    </section>
+
+    <section>
+      <h2>what's next</h2>
+      <ul>
+        <li>Cut figures out of her paintings in Photoshop and use them as stickers around the site</li>
+        <li>Add the side menu on phones from Chelsea's first notes</li>
+        <li>Add painting titles and years to the gallery</li>
+      </ul>
+    </section>
+
+    <footer>
+      Process summary by Grace Wang. Site content from Wikipedia and Kaikai Kiki. All paintings by Aya Takano.
+    </footer>
+
+  </main>
+
+</body>
+
+</html>
